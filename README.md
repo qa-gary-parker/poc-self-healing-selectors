@@ -104,3 +104,12 @@ APP_VERSION=v3 SUITE_DIR=tests-healed npx playwright test # healed suite vs next
 Healing runs used `claude -p` with the agent definitions in `.claude/agents/`.
 
 MIT. Public demo app written for this experiment — no real product code.
+
+<!-- links:start -->
+## Links
+
+- Write-up: [Self-Healing Tests: What the Vendors Aren't Telling You](https://garyparker.dev/blog/self-healing-tests-what-vendors-arent-telling-you)
+- Video: [youtu.be/91AwHj-XsrU](https://youtu.be/91AwHj-XsrU)
+- More experiments: [garyparker.dev/measured](https://garyparker.dev/measured)
+- Newsletter: [garyparker.dev/newsletter](https://garyparker.dev/newsletter)
+<!-- links:end -->
